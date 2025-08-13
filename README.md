@@ -38,7 +38,7 @@ Se tomó como base el panel creado por [@satnaing](https://github.com/satnaing) 
 Clonar el proyecto:
 
 ```bash
-git clone git@github.com:QWERTY-SOLUTIONS/foxy_panel_front.git
+git clone git@github.com:jluisdeveloper/Panel-ShadCN-Template.git
 ```
 
 Ingresar al directorio del proyecto:
@@ -83,7 +83,7 @@ zip -r dist.zip dist
 
 ---
 
-## 3. Conectarse al VPS
+## 3. Conectarse al VPS (AWS con archivo .pem)
 
 ```bash
 ssh -i /home/anarchist/Documents/keys/qwerty_services_aws.pem ubuntu@3.95.42.203
@@ -101,7 +101,7 @@ rm -rf ./* ./.??*
 
 ---
 
-## 5. Volver a local y copiar el archivo dist.zip al VPS
+## 5. Volver a local y copiar el archivo dist.zip al VPS (AWS con archivo .pem)
 
 ```bash
 scp -i /home/anarchist/Documents/keys/qwerty_services_aws.pem dist.zip ubuntu@3.95.42.203:/home/ubuntu/foxy_panel/
@@ -109,7 +109,7 @@ scp -i /home/anarchist/Documents/keys/qwerty_services_aws.pem dist.zip ubuntu@3.
 
 ---
 
-## 6. Conectarse nuevamente al VPS
+## 6. Conectarse nuevamente al VPS (AWS con archivo .pem)
 
 ```bash
 ssh -i /home/anarchist/Documents/keys/qwerty_services_aws.pem ubuntu@3.95.42.203
@@ -164,7 +164,7 @@ rm dist.zip
 
 ## Autor
 
-Creado con 🤍 por [@satnaing](https://github.com/satnaing) y [@qwerty](https://github.com/QWERTY-SOLUTIONS)
+Creado con 🤍 por [@satnaing](https://github.com/satnaing), [@qwerty](https://github.com/QWERTY-SERVICES) Y [@AnarchistCoder](https://github.com/jluisdeveloper)
 
 ---
 
